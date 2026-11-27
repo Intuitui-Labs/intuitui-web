@@ -28,5 +28,6 @@ A research-innovation studio transforming Sri Lankan workflows through systems i
 - Strategic Blueprint: [docs/Intuitui Labs.md](./docs/Intuitui%20Labs.md)
 
 ## STATUS
+Stalled (2026-11-27) — Active development is paused indefinitely because the primary maintainer is unavailable (bus factor).
 Phase 2/3 build.
 Operates as a portfolio and service gateway for Neev's professional work.

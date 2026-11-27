@@ -1,5 +1,9 @@
 # Intuitui Labs Web
 
+> [!NOTE]
+> **Repository Status: Stalled (2026-11-27)**  
+> Active development on this repository is paused indefinitely because the primary maintainer is unavailable (bus factor).
+
 **Intuitui Labs** is a Systems Intelligence & Humane Innovation Studio focused on transforming Sri Lankan workflows through research, design, and elegant technology.
 
 ## 🧠 Core Concept

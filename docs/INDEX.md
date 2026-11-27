@@ -1,14 +1,18 @@
 ---
 title: "Intuitui Web Documentation Index"
-status: "active"
+status: "stalled"
 created: 2026-07-28
-updated: 2026-09-17
+updated: 2026-11-27
 author: "Naveen"
 scribe: "Antigravity"
-tags: [intuitui, web, index, sop]
+tags: [intuitui, web, index, sop, stalled]
 ---
 
 # Intuitui Web Documentation Index
+
+> [!NOTE]
+> **Repository Status: Stalled (2026-11-27)**  
+> Active development on this repository is paused indefinitely because the primary maintainer is unavailable (bus factor).
 
 This index acts as the central reference for all specifications, standards, and blueprints across the Intuitui ecosystem.
 
